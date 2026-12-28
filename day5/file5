@@ -1,0 +1,15 @@
+ubuntu version-- cat/etc/os-release
+apt --version
+sudo apt update
+sudo apt innstall app name
+sudo apt remove nano
+sudo apt purge nano
+sudo apt autoremove 
+sudo apt search  nginx
+sudo apt show nginx
+sudo apt dpkg -l
+mkdir update
+touch  upgrade
+sudo apt install  vim
+grep 'good' filename
+

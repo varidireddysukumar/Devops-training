@@ -1,0 +1,25 @@
+#!/bin/bash
+check_status() {
+     echo "check app"
+     return 0
+}
+
+check_status
+if [ "$?" -eq 0 ]
+then
+    echo "seen"
+fi
+
+
+
+
+
+
+
+
+course() {
+   echo "mech"
+}
+result=$(course)
+echo "$result"
+

@@ -1,0 +1,5 @@
+#!/bin/bash
+for ((sukumar=1;sukumar<=10;sukumar++))
+do
+    echo "$sukumar"
+done

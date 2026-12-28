@@ -1,0 +1,74 @@
+====================================
+       NETWORK DIAGNOSTIC REPORT
+====================================
+
+DATE AND TIME
+Thu Dec 17 11:01:14 UTC 2026
+
+HOSTNAME
+DESKTOP-EVECSSA
+
+CURRENT USER
+sukumarreddy
+
+NETWORK INTERFACES AND IP ADDRESSES
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.28.185.11/20 fe80::215:5dff:fee1:dce0/64 
+
+ROUTING TABLE
+default via 172.28.176.1 dev eth0 proto kernel onlink 
+172.28.176.0/20 dev eth0 proto kernel scope link src 172.28.185.11 
+
+DNS CONFIGURATION
+nameserver 8.8.8.8
+options use-vc
+
+LISTENING PORTS
+Netid State  Recv-Q Send-Q  Local Address:Port Peer Address:Port
+udp   UNCONN 0      0           127.0.0.1:323       0.0.0.0:*   
+udp   UNCONN 0      0           127.0.0.1:323       0.0.0.0:*   
+udp   UNCONN 0      0           127.0.0.1:323       0.0.0.0:*   
+udp   UNCONN 0      0          127.0.0.54:53        0.0.0.0:*   
+udp   UNCONN 0      0       127.0.0.53%lo:53        0.0.0.0:*   
+udp   UNCONN 0      0      10.255.255.254:53        0.0.0.0:*   
+udp   UNCONN 0      0               [::1]:323          [::]:*   
+udp   UNCONN 0      0               [::1]:323          [::]:*   
+udp   UNCONN 0      0               [::1]:323          [::]:*   
+tcp   LISTEN 0      128           0.0.0.0:2222      0.0.0.0:*   
+tcp   LISTEN 0      4096    127.0.0.53%lo:53        0.0.0.0:*   
+tcp   LISTEN 0      4096       127.0.0.54:53        0.0.0.0:*   
+tcp   LISTEN 0      511           0.0.0.0:80        0.0.0.0:*   
+tcp   LISTEN 0      4096          0.0.0.0:22        0.0.0.0:*   
+tcp   LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*   
+tcp   LISTEN 0      128              [::]:2222         [::]:*   
+tcp   LISTEN 0      511              [::]:80           [::]:*   
+tcp   LISTEN 0      4096             [::]:22           [::]:*   
+
+CONNECTIVITY TEST: LOOPBACK
+PING 127.0.0.1 (127.0.0.1) 56(84) bytes of data.
+64 bytes from 127.0.0.1: icmp_seq=1 ttl=64 time=1.17 ms
+64 bytes from 127.0.0.1: icmp_seq=2 ttl=64 time=0.076 ms
+
+--- 127.0.0.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 0.076/0.624/1.172/0.548 ms
+Loopback test: SUCCESS
+
+CONNECTIVITY TEST: HTTPS
+HTTP/2 200 
+date: Thu, 17 Dec 2026 11:01:14 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+last-modified: Sat, 12 Dec 2026 13:58:34 GMT
+allow: GET, HEAD
+accept-ranges: bytes
+age: 6
+cf-cache-status: HIT
+cf-ray: a6b56dbe9b00ce87-SIN
+alt-svc: h3=":443"; ma=86400
+
+HTTPS test: SUCCESS
+
+====================================
+          REPORT COMPLETED
+====================================

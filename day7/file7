@@ -1,0 +1,37 @@
+ps
+display all process--> ps -ef
+diff formate --> df aux
+ps aux |grep nginx --> praticular process
+pgrep -a nginx
+ps -ef |grep'[n]ginx'
+ top
+sleep 10
+sleep 10 &
+find the process --< pgrep -a sleep
+sleep the test process kill PID
+kill -l
+ps -p 1 -o comm==
+sudo apt update
+sudo apt install nginx -y
+nginx -v
+sudo systemctl status nginx
+sudo systemctl start nginx
+sudo systemctl status nginx |grep mem
+sudo systemctl start nginx |grep mem
+sudo systemctl  reload nginx 
+sudo  systemctl restart nginx
+sudo systemctl stop nginx
+sudo nginx -t
+sudo systemctl is-enable nginx
+sudo systemctl enable --now nginx
+sudo systemctl disable --now nginx
+sudo systemctl list-units--type=service--state=running
+sudo systemctl list-units-files--type=service
+curl -I http://localhost
+sudo ss -l tnp |grep nginx
+sudo ss -lTnp |grep':80'
+sudo ngix -t
+own log ---> 
+sudo tail -f /var/log/nginx/access.log
+sudo tail -f /var/log/nginx/error.log
+

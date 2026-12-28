@@ -1,0 +1,21 @@
+whoami
+pwd
+unamme -a
+cat /etc/os-release
+sudo apt update
+cd / 
+ls
+pwd
+cd /etc
+ls
+cat /etc/passwd
+cat /etc/group
+ls |head -5
+ls |tail -5
+cat os-release
+cd /home
+ls 
+pwd
+cd ~
+pwd
+

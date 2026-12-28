@@ -1,0 +1,32 @@
+#!/bin/bash
+
+name=sukumar
+age=20
+city=hyd
+duraction="3 months"
+
+
+echo "name:$name"
+echo "age:$age"
+echo "city:$city"
+echo "duraction:$duraction"
+
+
+
+a=20
+b=25
+sum=$(( a + b ))
+
+
+echo "first number: $a"
+echo "second number: $b"
+
+
+echo $(( 20 + 25 ))
+echo $(( 20 - 5 ))
+echo $(( 20 * 25 ))
+echo $(( 20 / 25 ))
+
+read -p "this is my pratice:" username
+
+echo "variable $username"

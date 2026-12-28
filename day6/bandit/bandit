@@ -1,0 +1,34 @@
+ssh bandit1@bandit.labs.overthewire.org -p 2220
+----- bandit0
+ssh bandit1@bandit.labs.overthewire.org -p 2220
+--ls cat readme
+ssh bandit2@bandit.labs.overthewire.org -p 2220
+--cat./-show passwd
+ssh bandit3@bandit.labs.overthewire.org -p 2220
+cd in here
+cat.hidden
+ssh bandit4@bandit.labs.overthewire.org -p 2220
+cd ~/inhere
+ls -al
+file./*
+cat ./-file02
+ssh bandit5@bandit.labs.overthewire.org -p 2220
+cd~/inhere
+ls -l
+cat ./maybehere07/.file2
+ssh bandit6@bandit.labs.overthewire.org -p 2220
+cat/path/from/your/output
+ssh bandit7@bandit.labs.overthewire.org -p 2220
+ls
+data..txt
+ssh bandit8@bandit.labs.overthewire.org -p 2220
+ls
+sort data.txt |uniq -u
+ssh bandit9@bandit.labs.overthewire.org -p 2220
+strings data.txt
+strings data.txt |grep "===" -show passwd
+ssh bandit10@bandit.labs.overthewire.org -p 2220
+ls
+data.txt
+cat data.txt
+base64 -d data.txt

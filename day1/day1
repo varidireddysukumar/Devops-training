@@ -1,0 +1,22 @@
+day 1 
+whoami
+pwd
+ls -l
+mkdir devops-training 
+cd devops-training
+vi file1
+
+devops-> combination of dev and opt it helps deleiver software faster and more realiabily throw automation and collabiration
+
+culture-> dev and opt working together instead of working saperatly
+
+CI/CD -> used to automation testing,building.it helps software faster and make few manual errors
+
+CI -> developer freq merge the code into a shared repo automated build and test perform
+
+CD -> automate the procees of preparing and deploying software changes
+
+Lifecycle -> continuos process of deploying and monitoring software applications
+
+Loop -> plan-code-build-test-release-deploy-operate-monitor
+

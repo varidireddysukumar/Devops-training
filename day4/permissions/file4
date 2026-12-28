@@ -1,0 +1,29 @@
+whoami
+pwd
+cat /etc/passwd
+cat /etc/group
+sudo adduser vsr
+sudo useradd sr
+sudo groupadd reddy
+sudo passwd username
+mkdir files
+touch file1
+ no of users -> sudo useradd -m -s /bin/bash username
+id username
+ls -ld/home/name
+getent group name
+add user to group -> sudo usermod -aG group name username
+id username
+sub - user
+sudo apt update
+sudo -l
+755 O+RWX,G+RX,U+RX
+777 EVERY ONE CAN R,W,X
+700 O+RWX
+644 O+RW,G+R,U+R
+600 O+RW ONLY
+664 O+RW,G+RW,U+R
+change ownership -> sudo chown username groupname
+ls -l
+change owner and group -> sudo  chown user:group filename
+

@@ -1,0 +1,153 @@
+Terminal 1 – Client
+
+Open Windows PowerShell and type:-> wsl -d Ubuntu
+Terminal 2 – Server
+
+Open another Windows PowerShell window and type: -> wsl -d Ubuntu-26.04
+TERMINAL 2 -> Check systemd Type:-> ps -p 1 -o comm= 
+Update Ubuntu packages -> sudo apt update
+ Install OpenSSH Server -> sudo apt install openssh-server -y
+Create remote Linux user -> sudo adduser devopsuser
+                              id devopsuser
+Check password status: -> sudo passwd -S devopsuser
+Create SSH runtime directory -> sudo mkdir -p /run/sshd
+                             -> sudo chmod 755 /run/sshd
+                             -> ls -ld /run/sshd
+Configure SSH port 2222 -> sudo nano /etc/ssh/sshd_config.d/00-custom-port.conf
+
+Nano editor opens-> Type this exact line:->Port 2222
+sudo sshd -t
+sudo sshd -T | grep -E '^(port|listenaddress)'
+Disable SSH socket activation -> sudo systemctl disable --now ssh.socket                             -> sudo systemctl is-active ssh.socket
+Restart SSH service -> sudo systemctl restart ssh
+                    -> sudo systemctl status ssh --no-pager -l
+Verify listening port -> sudo ss -tlnp | grep ':2222'
+Configure SSH Client -> TERMINAL 1 -> Go to Linux home directory
+cd ~
+pwd
+Check SSH directory -> ls -la ~/.ssh
+Generate SSH key pair -> ssh-keygen -t ed25519 -C "devops-day10"
+Test network connectivity -> nc -vz 127.0.0.1 2222
+Connect to the SSH Server
+
+TERMINAL 1 – Ubuntu (SSH CLIENT)
+ ->ssh -p 2222 devopsuser@127.0.0.1
+Verify remote login -> whoami,hostname,pwd
+Exit remote session -> exit
+Install public key on the server -> TERMINAL=-1
+ssh-copy-id -p 2222 -i ~/.ssh/id_ed25519.pub devopsuser@127.0.0.1
+
+Test passwordless SSH login ->
+ssh -o PreferredAuthentications=publickey -o PasswordAuthentication=no -p 2222 devopsuser@127.0.0.1
+whoami
+pwd
+exit
+
+TERMINAL 1 – Ubuntu (SSH CLIENT)
+
+Create a practice directory:
+mkdir -p ~/day10
+Move into it: cd ~/day10
+Check location: pwd
+
+Create a client file -> echo "This file is transferred using SCP" > client-file.txt
+
+cat client-file.txt
+
+Upload the file to server : 
+scp -P 2222 client-file.txt devopsuser@127.0.0.1:/home/devopsuser/
+
+Verify uploaded file
+Connect: -> ssh -p 2222 devopsuser@127.0.0.1
+On the remote server, type: ls -l ,cat client-file.txt ,exit
+SCP – Server to Client file transfer : -
+TERMINAL 2 – SSH SERVER, logged in as devopsuser
+
+ssh -p 2222 devopsuser@127.0.0.1
+
+echo "This file is transferred from server to client" > server-file.txt
+ls -l
+cat server-file.txt
+exit
+
+TERMINAL 1 – SSH CLIENT
+
+Move to your practice folder:
+cd ~/day10
+Download the file:
+scp -P 2222 devopsuser@127.0.0.1:/home/devopsuser/server-file.txt .
+ls l
+cat server-file.txt
+
+Transfer a complete directory: TERMINAL 1 – SSH CLIENT
+
+Make sure you are in:
+
+Create folders:
+
+mkdir -p project-files/scripts
+
+mkdir -p project-files/logs
+
+Create a deployment script:
+
+echo "Deployment script" > project-files/scripts/deploy.sh
+
+Create an application log:
+
+echo "Application started" > project-files/logs/app.log
+
+Verify all files: find project-files -type f
+
+Upload the entire directory : ->
+scp -r -P 2222 project-files devopsuser@127.0.0.1:/home/devopsuser/
+Verify on server : ssh -p 2222 devopsuser@127.0.0.1
+                 -> ls -R project-files
+
+cat project-files/scripts/deploy.sh
+cat project-files/logs/app.log
+exit
+
+         Quick command reference
+
+Check SSH service : sudo systemctl status ssh
+
+Check SSH port : sudo ss -tlnp | grep ':2222'
+
+Validate configuration :  sudo sshd -t
+
+Show effective port : sudo sshd -T | grep '^port'
+
+Generate key : ssh-keygen -t ed25519
+
+Copy public key : ssh-copy-id -p 2222 -i ~/.ssh/id_ed25519.pub devopsuser@127.0.0.1
+
+Connect to server : ssh -p 2222 devopsuser@127.0.0.1
+
+Upload file : scp -P 2222 file user@host:/path/
+
+Download file :scp -P 2222 user@host:/path/file .
+
+Upload directory : scp -r -P 2222 folder user@host:/path/
+
+Exit remote session : exit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

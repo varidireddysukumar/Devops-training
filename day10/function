@@ -1,0 +1,25 @@
+#!/bin/bash
+function_name() {
+        commands
+}
+
+
+
+
+#!/bin/bash
+sukumar() {
+   echo "i love vindesh"
+}
+sukumar
+
+
+
+
+#!/bin/bash
+
+sukumar() {
+   echo "i love"
+}
+
+sukumar
+

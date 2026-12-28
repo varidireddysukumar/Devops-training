@@ -1,0 +1,20 @@
+#!/bin/bash
+
+status="running"
+if [ "$status"="running" ]
+then
+    echo "app runnung"
+else
+    echo "app stop"
+fi
+
+
+
+
+status="running"
+if [ "$status"="running" ]
+then
+    echo "app running"
+else
+    echo "app stop"
+fi

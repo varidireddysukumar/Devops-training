@@ -1,0 +1,11 @@
+#!/bin/bash
+marks=100
+if [ "$marks" -ge 90 ]
+then 
+    echo "grade-a"
+elif [ "$marks" -ge 50 ]
+then
+    echo "grade-b"
+else
+    echo "grade-c"
+fi

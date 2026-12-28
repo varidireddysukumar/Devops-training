@@ -1,0 +1,74 @@
+#whoami
+hostname
+hostname -i
+ip addr
+ip -br addr
+# default gateway - ip route
+ip route | grep default
+DNS --> congig cat /etc/reslov.conf
+ipv4 and ipv6 --> ip -4 addr & ip -6 addr
+loopback --> ping -c 4 127.0.1.1
+public ip --> curl -4 https://api.ipify.org
+TCP/IP stack -> ping -c 4 127.0.0.1
+wsl default gateway -> ip route | grep default
+gateway -> ping -c 4 127.0.1.1
+Test Internet connectivity using an IP address -> ping -c 4 1.1.1.1
+Test DNS reso -> getent hosts google.com
+              -> getent ahosts google.com
+Test HTTPS connectivity -> curl -I https://example.com
+ports -> ss -tuln
+      -> ss -tan
+      -> ss-uan
+user a port -> sudo ss -tulpn
+sudo apt update
+sudo apt install netcat-openbsd -y
+particular port -> nc -vz example.com 443
+sudo apt install tcpdump -y
+tcpdump --version
+interface -> ip -br addr
+Terminal 1 ICMP ->  sudo tcpdump -ni eth0 icmp
+Terminal 2 ping -c 4 1.1.1.1
+Terminal 1: sudo tcpdump -ni eth0 port 53
+Terminal 2: getent hosts example.com
+Terminal 1: sudo tcpdump -ni eth0 tcp port 443
+Terminal 2: curl -I https://example.com
+SUBNET :
+Use this reference:
+Binary octet	Decimal
+00000000	0
+10000000	128
+11000000	192
+11100000	224
+11110000	240
+11111000	248
+11111100	252
+11111110	254
+11111111	255
+
+Python installation --> python3 --version
+                   sudo apt update
+                   sudo apt install python3 -y
+pwd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

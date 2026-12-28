@@ -1,0 +1,23 @@
+#!/bin/bash
+disk_usage=80
+if [ "$disk_usage" -ge 90 ]
+then
+    echo "warning: disk hard"
+else
+    echo "disk clean"
+fi
+
+
+
+
+
+
+
+#!/bin/bash
+disk_usage=90
+if [ "$disk_usage" -ge 80 ]
+then
+    echo "space free"
+else
+    echo  "hard"
+fi

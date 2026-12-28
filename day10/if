@@ -1,0 +1,6 @@
+#!/bin/bash
+age=30
+if [ "$age" -ge 20 ]
+then
+    echo "gater thhan"
+fi

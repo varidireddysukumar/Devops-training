@@ -1,0 +1,25 @@
+#!/bin/bash
+
+vindi_user() {
+     echo "love $1,$2,$3"
+}
+
+vindi_user "sr"
+vindi_user "reddy"
+
+
+details_user() {
+       echo "name:$1"
+       echo "course:$2"
+}
+details_user "suku" "vsr"
+
+
+
+
+show_details() {
+    echo "name:$1"
+    echo "course:$2"
+}
+show_details "sukumar" "Devops"
+

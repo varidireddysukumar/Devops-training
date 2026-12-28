@@ -1,0 +1,30 @@
+
+#!/bin/bash
+
+# Set warning threshold
+threshold=80
+
+# Function to check disk usage
+check_disk() {
+
+    echo "Checking disk usage..."
+
+    usage=$(df -P / | awk 'NR==2 {gsub("%","",$5); print $5}')
+
+    echo "Current disk usage: ${usage}%"
+
+    if [ "$usage" -ge "$threshold" ]
+    then
+        echo "WARNING: Disk usage is HIGH"
+    else
+        echo "OK: Disk usage is NORMAL"
+    fi
+}
+
+# Run the function three times
+for count in 1 2 3
+do
+    echo "Check number: $count"
+    check_disk
+    echo "----------------------"
+done
