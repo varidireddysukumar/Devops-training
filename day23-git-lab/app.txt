@@ -1,3 +1,4 @@
+OWNER: VSR
 Application: devops
 PORT:45000
-STATUS: DEVP + OPT
+STATUS: DEVP
