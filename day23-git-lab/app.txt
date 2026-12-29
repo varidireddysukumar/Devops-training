@@ -1,0 +1,3 @@
+Application: devops
+PORT:20000
+STATUS: DEVP + OPT
