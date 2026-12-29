@@ -1,3 +1,4 @@
+OWNER: VSR
 Application: devops
 PORT:8500
 STATUS=developement
