@@ -9,7 +9,5 @@ Branching Strategy: Feature Branch Workflow
 Status: In Progress
 
 Feature: pull req workflow
-Please capitalize this feature name consistently:
-"Feature: Pull Request Workflow"
 
 Developer: Feature Branch Developer
