@@ -1,10 +1,9 @@
 #!/bin/bash
 
-echo "starting deployment check.."
+echo "Starting deployment check..."
 
-APP_NAME="devops training"
+APP_NAME="${APP_NAME:-DevOps Training}"
 
-echo "application: $APP_NAME"
+echo "Application: $APP_NAME"
 
-echo "deployment check completed."
-
+echo "Deployment check completed."
