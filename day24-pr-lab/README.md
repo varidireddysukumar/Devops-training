@@ -7,7 +7,5 @@ Topic: Pull Requests and Code Review
 Branching Strategy: Feature Branch Workflow
 
 Status: In Progress
-
-Feature: pull req workflow
-
+Feature: Pull Request Workflow
 Developer: Feature Branch Developer
